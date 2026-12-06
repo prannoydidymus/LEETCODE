@@ -55,6 +55,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/prannoydidymus/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/prannoydidymus/LEETCODE/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/prannoydidymus/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/prannoydidymus/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -130,4 +131,5 @@
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prannoydidymus/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/prannoydidymus/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
