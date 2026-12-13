@@ -58,6 +58,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/prannoydidymus/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/prannoydidymus/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/prannoydidymus/LEETCODE/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/prannoydidymus/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/prannoydidymus/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/prannoydidymus/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
