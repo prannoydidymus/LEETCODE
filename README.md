@@ -40,6 +40,7 @@
 | [1527-patients-with-a-condition](https://github.com/prannoydidymus/LEETCODE/tree/master/1527-patients-with-a-condition) |
 | [1587-bank-account-summary-ii](https://github.com/prannoydidymus/LEETCODE/tree/master/1587-bank-account-summary-ii) |
 | [1683-invalid-tweets](https://github.com/prannoydidymus/LEETCODE/tree/master/1683-invalid-tweets) |
+| [1693-daily-leads-and-partners](https://github.com/prannoydidymus/LEETCODE/tree/master/1693-daily-leads-and-partners) |
 | [1729-find-followers-count](https://github.com/prannoydidymus/LEETCODE/tree/master/1729-find-followers-count) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/prannoydidymus/LEETCODE/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/prannoydidymus/LEETCODE/tree/master/1757-recyclable-and-low-fat-products) |
