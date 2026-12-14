@@ -39,6 +39,7 @@
 | [1517-find-users-with-valid-e-mails](https://github.com/prannoydidymus/LEETCODE/tree/master/1517-find-users-with-valid-e-mails) |
 | [1527-patients-with-a-condition](https://github.com/prannoydidymus/LEETCODE/tree/master/1527-patients-with-a-condition) |
 | [1587-bank-account-summary-ii](https://github.com/prannoydidymus/LEETCODE/tree/master/1587-bank-account-summary-ii) |
+| [1661-average-time-of-process-per-machine](https://github.com/prannoydidymus/LEETCODE/tree/master/1661-average-time-of-process-per-machine) |
 | [1683-invalid-tweets](https://github.com/prannoydidymus/LEETCODE/tree/master/1683-invalid-tweets) |
 | [1693-daily-leads-and-partners](https://github.com/prannoydidymus/LEETCODE/tree/master/1693-daily-leads-and-partners) |
 | [1729-find-followers-count](https://github.com/prannoydidymus/LEETCODE/tree/master/1729-find-followers-count) |
